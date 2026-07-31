@@ -1,0 +1,2 @@
+# KnowledgeGPT-Enterprise-Retrieval-Augmented-Generation-RAG-Question-Answering-System
+KnowledgeGPT is an end-to-end Retrieval-Augmented Generation (RAG) application that enables intelligent document-based question answering using LangChain, FAISS, Hugging Face Embeddings, OpenAI API, and Streamlit. It combines semantic retrieval with LLM-powered generation to deliver accurate, context-aware responses from uploaded documents.
